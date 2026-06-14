@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teaching in a Digital Age</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="teaching.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header>
+  <button class="site-logo" onclick="showHome()" aria-label="Go to home page">
+    Teaching in a Digital Age
+    <small>Guidelines for designing teaching and learning</small>
+  </button>
+  <button class="back-btn" id="back-btn" onclick="showHome()" aria-label="Back to all chapters">← All chapters</button>
+</header>
+
+<!-- HOME VIEW -->
+<div id="home-view">
+  <section id="hero" aria-label="Book introduction">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-stripes" aria-hidden="true"></div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">Open Textbook · CC BY-NC 4.0</span>
+      <h1 class="hero-title">Teaching in a<br><em>Digital Age</em></h1>
+      <p class="hero-sub-title">Guidelines for designing teaching and learning. A comprehensive guide through the pedagogies, technologies, and strategies shaping education today — from campus classrooms to massive open online courses.</p>
+      <div class="hero-actions">
+        <button class="hero-cta" onclick="document.getElementById('chapters-view').scrollIntoView({behavior:'smooth'})">Read the book</button>
+        <button class="hero-cta-ghost" onclick="showPage('bibliography')">Bibliography</button>
+      </div>
+    </div>
+    <div class="hero-author" aria-hidden="true">
+      <span>Author</span>
+      <strong>Tony Bates</strong>
+    </div>
+  </section>
+
+  <nav id="special-nav" aria-label="Appendices and references">
+    <button class="special-btn" onclick="showPage('app1')">📐 Appendix 1: Learning Environments</button>
+    <button class="special-btn" onclick="showPage('app2')">❓ Appendix 2: Media Selection Questions</button>
+    <button class="special-btn" onclick="showPage('app3')">✅ Appendix 3: Quality Standards</button>
+    <button class="special-btn" onclick="showPage('app4')">📝 Appendix 4: Independent Reviews</button>
+    <button class="special-btn" onclick="showPage('bibliography')">📚 Bibliography</button>
+  </nav>
+
+  <main id="chapters-view">
+    <p class="section-label">Chapters</p>
+    <div class="chapters-grid" role="list" id="chapters-grid"></div>
+  </main>
+</div>
+
+<!-- ARTICLE VIEW -->
+<div id="article-view" aria-live="polite" tabindex="-1"></div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Teaching in a Digital Age</div>
+  <div class="footer-sub">Tony Bates · CC BY-NC 4.0</div>
+  <div class="footer-cc">
+    <a href="http://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">
+      <img src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" alt="Creative Commons Attribution-NonCommercial 4.0 International License">
+    </a>
+  </div>
+  <p class="footer-text">
+    This work is based on <a href="https://opentextbc.ca/teachinginadigitalage/" target="_blank" rel="noopener">'Teaching in a digital age'</a> and is licensed under a <a href="http://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">Creative Commons Attribution-NonCommercial 4.0 International License</a>.
+  </p>
+</footer>
+
+<script src="teaching.js"></script>
+</body>
+</html>
